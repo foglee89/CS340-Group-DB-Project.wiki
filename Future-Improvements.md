@@ -1,0 +1,1 @@
+Potential expansions of the project for future usage.
